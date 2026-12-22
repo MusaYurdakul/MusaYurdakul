@@ -24,7 +24,7 @@ Bilgisayar Programcılığı / Yazılım Geliştirme Uzmanı. Nesneye dayalı pr
 | [BIST Analiz Botu](https://github.com/MusaYurdakul/bist-analiz-botu) | 494 hisseyi tarayan sinyal paneli ve otonom işlem botu | Python · Flask |
 | [EdgeAI Kalite Kontrol](https://github.com/MusaYurdakul/edgeai-kalite-kontrol) | Kamera ile gerçek zamanlı ürün kalite kontrolü + konveyör simülasyonu | Python · OpenCV |
 | [Kalibra](https://github.com/MusaYurdakul/emlak-foto-iyilestirme) | Emlak & Airbnb fotoğraf iyileştirme ve sinematik tur videoları | Python · AI |
-| [Fit Yurdakul](https://github.com/MusaYurdakul/fit-yurdakul) | Kişisel veriye dayalı antrenman, toparlanma ve beslenme takibi; çevrimdışı çalışan mobil uygulama | TypeScript · React · Node.js |
+| [Fit Bear](https://github.com/MusaYurdakul/fit-bear) | Kişisel veriye dayalı antrenman, kardiyo, toparlanma ve beslenme takibi; 3D anatomi animasyonları, fotoğraftan kalori, çevrimdışı çalışan mobil uygulama | TypeScript · React · Three.js · Node.js |
 
 <p>
   <a href="https://github.com/MusaYurdakul/bist-analiz-botu"><img src="https://raw.githubusercontent.com/MusaYurdakul/bist-analiz-botu/main/docs/panel-tarama.png" width="32%" alt="BIST Analiz Botu"></a>
