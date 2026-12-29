@@ -27,9 +27,10 @@ Bilgisayar Programcılığı / Yazılım Geliştirme Uzmanı. Nesneye dayalı pr
 | [Fit Bear](https://github.com/MusaYurdakul/fit-bear) | Kişisel veriye dayalı antrenman, kardiyo, toparlanma ve beslenme takibi; 3D anatomi animasyonları, fotoğraftan kalori, çevrimdışı çalışan mobil uygulama | TypeScript · React · Three.js · Node.js |
 
 <p>
-  <a href="https://github.com/MusaYurdakul/bist-analiz-botu"><img src="https://raw.githubusercontent.com/MusaYurdakul/bist-analiz-botu/main/docs/panel-tarama.png" width="32%" alt="BIST Analiz Botu"></a>
-  <a href="https://github.com/MusaYurdakul/edgeai-kalite-kontrol"><img src="https://raw.githubusercontent.com/MusaYurdakul/edgeai-kalite-kontrol/main/docs/konveyor-simulasyon.png" width="32%" alt="EdgeAI Kalite Kontrol"></a>
-  <a href="https://github.com/MusaYurdakul/emlak-foto-iyilestirme"><img src="https://raw.githubusercontent.com/MusaYurdakul/emlak-foto-iyilestirme/main/docs/kalibra-web.png" width="32%" alt="Kalibra"></a>
+  <a href="https://github.com/MusaYurdakul/bist-analiz-botu"><img src="https://raw.githubusercontent.com/MusaYurdakul/bist-analiz-botu/main/docs/panel-tarama.png" width="49%" alt="BIST Analiz Botu"></a>
+  <a href="https://github.com/MusaYurdakul/edgeai-kalite-kontrol"><img src="https://raw.githubusercontent.com/MusaYurdakul/edgeai-kalite-kontrol/main/docs/konveyor-simulasyon.png" width="49%" alt="EdgeAI Kalite Kontrol"></a>
+  <a href="https://github.com/MusaYurdakul/emlak-foto-iyilestirme"><img src="https://raw.githubusercontent.com/MusaYurdakul/emlak-foto-iyilestirme/main/docs/kalibra-web.png" width="49%" alt="Kalibra"></a>
+  <a href="https://github.com/MusaYurdakul/fit-bear"><img src="https://raw.githubusercontent.com/MusaYurdakul/fit-bear/main/docs/tanitim.png" width="49%" alt="Fit Bear"></a>
 </p>
 
 ## 🚀 Açık Kaynak Projelerim
